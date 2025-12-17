@@ -1,0 +1,15 @@
+# Bibliotecas
+mysql-connector-j-9.4.0/
+*.jar
+
+# NetBeans
+/build/
+/dist/
+/nbproject/private/
+
+# Sistema
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
